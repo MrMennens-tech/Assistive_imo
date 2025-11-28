@@ -1,0 +1,6 @@
+pywinauto
+pyperclip
+keyboard
+pywin32
+PyQt6
+psutil

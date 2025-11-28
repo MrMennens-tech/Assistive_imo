@@ -1,0 +1,50 @@
+{
+    "favorites": [
+        {
+            "name": "imo Team",
+            "image": null
+        },
+        {
+            "name": "Papa",
+            "image": "assets\\845x1200.jpg"
+        },
+        {
+            "name": "Begeleiding",
+            "image": null
+        },
+        {
+            "name": "Broer",
+            "image": null
+        },
+        {
+            "name": "Zus",
+            "image": null
+        }
+    ],
+    "messages": [
+        "Hoi, hoe gaat het?",
+        "Ik wil graag videobellen.",
+        "Ja",
+        "Nee",
+        "Ik kom er zo aan.",
+        "Etenstijd!",
+        "Tot straks."
+    ],
+    "emojis": [
+        "\ud83d\udc4d",
+        "\ud83d\udc4e",
+        "\ud83d\ude02",
+        "\u2764\ufe0f",
+        "\ud83d\ude22",
+        "\ud83d\udc4b",
+        "\ud83c\udf89",
+        "\ud83d\ude2d",
+        "\ud83e\udd76",
+        "\ud83e\udd28"
+    ],
+    "dwell_time": 3.0,
+    "width_percentage": 20,
+    "theme": "Light",
+    "display_mode": "Foto + Naam",
+    "emoji_columns": 3
+}
